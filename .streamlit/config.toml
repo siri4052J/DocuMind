@@ -1,0 +1,5 @@
+[theme]
+base="dark"
+primaryColor="#8B5CF6"
+[server]
+maxUploadSize=30

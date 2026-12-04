@@ -1,0 +1,35 @@
+.env
+venv/
+.venv/
+data/
+__pycache__/
+*.pyc
+.DS_Store
+MASTER_PROMPT.md
+
+app_backup.py
+MASTER_PROMPT.md
+
+app_ui_backup.py
+
+app_premium_backup.py
+
+# Private configuration
+.env
+MASTER_PROMPT.md
+
+# Local environment and data
+venv/
+data/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Development backups
+app_backup.py
+app_ui_backup.py
+app_premium_backup.py
+
+# Local AI development tools
+.agents/
+.claude/
